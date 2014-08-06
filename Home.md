@@ -8,4 +8,5 @@ If you have any problem, please [send an issue](https://github.com/bither/bither
 
 You may find the following pages useful.
 
+* [Build Bither Android](https://github.com/bither/bither-android/wiki/bulid-bither-android)
 * [QR Codes content format](https://github.com/bither/bither-android/wiki/QR-Codes-content-format)
