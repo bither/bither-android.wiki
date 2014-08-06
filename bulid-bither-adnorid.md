@@ -1,3 +1,5 @@
+### Bulid bither-android
+
 To get started, ensure you have the latest JDK and Android SDK installed . 
 
 You must configure the path of JDK and Android SDK. 
@@ -15,6 +17,8 @@ Now try running one of the example apps:
     gradle assembleDebug
 
 You will get apk from ../bither-android/build/outputs/apk/bither-android-debug.apk
+
+### Run bither-android in Android Studio
 
 If you want to modify the our code .  You can use Android Studio 
 
