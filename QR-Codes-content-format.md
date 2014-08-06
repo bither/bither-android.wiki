@@ -1,6 +1,6 @@
-#General Encoding Method
+Since some kinds of contents in the field of bitcoin can be long, Bither support QR Code [pagination](#pagination-method). And in order to use less pages of QR Codes, Bither does the following optimizations. These optimizations' main goal is to contain all the content that Bither needs with only digits, uppercased letters and a few punctuations.
 
-Since some kinds of contents in the field of bitcoin can be long, Bither support QR Code pagination. And in order to use less pages of QR Codes, Bither does the following optimizations. These optimizations' main goal is to contain all the content that Bither needs with only digits, uppercased letters and a few punctuations.
+#General Encoding Method
 
 * All byte arrays are converted to uppercased hex strings.
 * Uppercased letters in addresses are transformed to * followed by the letter. e.g. A -> \*A . And then all the letters are transform to uppercased. In this way, our donation address: 1BsTwoMaX3aYx9Nc8GdgHZzzAGmG669bC3  is transformed to  1\*BS\*TWO\*MA\*X3A\*YX9\*NC8\*GDG\*H\*ZZZ\*A\*GM\*G669B\*C3
@@ -9,7 +9,7 @@ Since some kinds of contents in the field of bitcoin can be long, Bither support
 
 #Pagination Method
 
-When we need multiple pages of QR Codes. We add "(Total page count minus 1):(current page index starts from 0):" in front of every page. e.g. QR Code Page 1 in 3 pages will be prefixed with "2:0:" (excluding the quotation marks).
+When we need multiple pages of QR Codes. We add `(Total page count minus 1):(current page index starts from 0):` in front of every page. e.g. QR Code Page 1 in 3 pages will be prefixed with `2:0:`.
 
 #Watch Only QR Code Format
 
