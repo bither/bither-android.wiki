@@ -13,7 +13,7 @@ When we need multiple pages of QR Codes. We add "(Total page count minus 1):(cur
 
 #Watch Only QR Code Format
 
-Public key byte arrays of all the addresses in cold wallet seperated by colons.
+Public key byte arrays of all the addresses in cold wallet seperated by colons maybe with a [pagination prefix](#pagination-method).
 
 #Encrypted Private Key QR Code Format
 
@@ -29,7 +29,7 @@ Private key in the form used by the Bitcoin "dumpprivkey" command.
 
 #Clone QR Code Format
 
-Encrypted private key QR Codes of all the addresses in cold wallet seperated by colons maybe with a pagination prefix.
+[Encrypted private key QR Codes](#encrypted-private-key-qr-code-format) of all the addresses in cold wallet seperated by colons maybe with a [pagination prefix](#pagination-method).
 
 #Unsigned Transaction QR Code Format
 
@@ -39,9 +39,9 @@ Following parts seperated by colons.
 * The transaction fee
 * The address to receive bitcoin
 * The amount of bitcoin being sent (not including transaction fee)
-* Sha256 hash byte arrays of all the transaction inputs seperated by colons.
+* Sha256 hash byte arrays of all the transaction inputs seperated by colons
 
-When all the above makes the content too long, pagination is added in front of every page of QR Codes.
+When all the above makes the content too long, [pagination](#pagination-method) is added in front of every page of QR Codes.
 
 #Signed Transaction QR Code Format
 
@@ -49,6 +49,7 @@ Cold wallet signed transacion QR Codes are made with the following steps.
 
 * Get all the input Sha256 hashes from the unsigned transaction QR Code
 * Decrypt the private key using user provided password
-* Sign the input hashes using the decrypted private key to make ECDSA signatures.
-* Build transaction input scripts from the ECDSA signatures and the public key.
-* Convert all the input script programs to hex strings and join them with colon as seperator.
+* Sign the input hashes using the decrypted private key to make ECDSA signatures
+* Build transaction input scripts from the ECDSA signatures and the public key
+* Convert all the input script programs to hex strings and join them with colon as seperator
+* [Pagination](#pagination-method) may be needed
