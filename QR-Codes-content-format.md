@@ -23,8 +23,8 @@ Public key byte arrays of all the addresses in cold wallet seperated by colons m
 
 Following parts seperated by colons.
 
-* The encrypted byte array
-* The initialisation vector byte array
+* The encrypted private key byte array
+* The private key initialisation vector byte array
 * The scrypt crypter salt byte array
 
 [source code](https://github.com/bither/bither-android/blob/master/bither-android/src/net/bither/util/PrivateKeyUtil.java#L39)
