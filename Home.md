@@ -6,4 +6,6 @@ This is the repository for Android version of Bither. Bither iOS version's repos
 
 If you have any problem, please [send an issue](https://github.com/bither/bither-android/issues/new).
 
+You may find the following pages useful.
+
 * [QR Codes content format](https://github.com/bither/bither-android/wiki/QR-Codes-content-format)
