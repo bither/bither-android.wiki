@@ -3,9 +3,9 @@ Since some kinds of contents in the field of bitcoin can be long, Bither support
 #General Encoding Method
 
 * All byte arrays are converted to uppercased hex strings.
-* Uppercased letters in addresses are transformed to * followed by the letter. e.g. A -> \*A . And then all the letters are transform to uppercased. In this way, our donation address: 1BsTwoMaX3aYx9Nc8GdgHZzzAGmG669bC3  is transformed to  1\*BS\*TWO\*MA\*X3A\*YX9\*NC8\*GDG\*H\*ZZZ\*A\*GM\*G669B\*C3
+* Uppercased letters in addresses are transformed to `*` followed by the letter. e.g. `A` -> `*A` . And then all the letters are transform to uppercased. In this way, our donation address: `1BsTwoMaX3aYx9Nc8GdgHZzzAGmG669bC3`  is transformed to  `1*BS*TWO*MA*X3A*YX9*NC8*GDG*H*ZZZ*A*GM*G669B*C3`
 * Amounts of bitcoins are represented by hex strings for the count of satoshis.
-* We use a colon ( : ) to seperate parts of the contents.
+* We use a colon (`:`) to seperate parts of the contents.
 
 #Pagination Method
 
@@ -25,7 +25,7 @@ Following parts seperated by colons.
 
 #Decrypted Private Key QR Code Format
 
-Private key in the form used by the Bitcoin "dumpprivkey" command.
+Private key in the form used by the Bitcoin `dumpprivkey` command.
 
 #Clone QR Code Format
 
