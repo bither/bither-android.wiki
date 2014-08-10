@@ -7,9 +7,17 @@ You must configure the path of JDK and Android SDK.
     export ANDROID_HOME=../Documents/android-sdk-macosx
     export PATH=$ANDROID_HOME/build-tools/19.1.0:$ANDROID_HOME/platform-tools:$PATH
 
-We use Gradle compilation our project .
+Make sure com.android.support .
+
+    Open Android Studio -> Tools -> Android -> SDK Manager.
+    Make sure Extras/Android Support Repository and Extras/Android Support Library are checked.
+    Click Install packages and wait util the packages are installed successfully.
+
+We use Gradle(1.10) compilation our project .
 
     Gradle: http://www.gradle.org/downloads
+
+You must use gradle (v1.10)
 
 Now try running one of the example apps:
 
@@ -36,5 +44,6 @@ Set Gradle of Android Studio
 You can  import project 
 
      File->Import Project  , Select  "bither-android" in the dir 
+
 
 
