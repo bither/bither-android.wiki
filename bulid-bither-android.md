@@ -5,6 +5,7 @@ To get started, ensure you have the latest JDK and Android SDK installed .
 You must configure the path of JDK and Android SDK. 
 
     echo "export ANDROID_HOME='Your android sdk path'" >> ~/.bash_profile
+    source ~/.bash_profile
 
 Make sure com.android.support .
 
