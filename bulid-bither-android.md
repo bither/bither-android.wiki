@@ -4,8 +4,7 @@ To get started, ensure you have the latest JDK and Android SDK installed .
 
 You must configure the path of JDK and Android SDK. 
 
-    export ANDROID_HOME=../Documents/android-sdk-macosx
-    export PATH=$ANDROID_HOME/build-tools/19.1.0:$ANDROID_HOME/platform-tools:$PATH
+    echo "export ANDROID_HOME='Your android sdk path'" >> ~/.bash_profile
 
 Make sure com.android.support .
 
