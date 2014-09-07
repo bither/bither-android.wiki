@@ -2,7 +2,7 @@
 
 To get started, ensure you have the latest JDK and Android SDK installed . 
 
-We use the submoule of git@github.com:bither/bitherj.git.
+We use the submoule of git@github.com:bither/bitherj.git
 
 You must configure the path of JDK and Android SDK. 
 
