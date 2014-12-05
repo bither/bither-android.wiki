@@ -3,6 +3,10 @@
 To get started, ensure you have the latest JDK and Android SDK installed . 
 
 We use the submoule(bitherj) of [bitherj](https://github.com/bither/bitherj.git)
+You can use "git clone git@github.com:bither/bither-android.git --recursive" to clone bither-android
+or if you have already cloned bither-android , you can execute the following commands 
+    git submodule init
+    git submodule update
 
 You must configure the path of JDK and Android SDK. 
 
