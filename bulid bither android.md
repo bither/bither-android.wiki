@@ -2,7 +2,7 @@
 
 To get started, ensure you have the latest JDK and Android SDK installed . 
 
-We use the submoule(bitherj) of [bitherj](https://github.com/bither/bitherj.git)
+We use the submodle(bitherj) of [bitherj](https://github.com/bither/bitherj.git)
 
 You can use "git clone git@github.com:bither/bither-android.git --recursive" to clone bither-android
 
