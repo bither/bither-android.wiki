@@ -1,1 +1,0 @@
-Whatta shitty wallet
