@@ -1,3 +1,3 @@
-Donate : 1BsTwoMaX3aYx9Nc8GdgHZzzAGmG669bC3
+Donate : 1D7ouZ1dudvnofGcBCtKVdH3caWDumBynH
 
 [Google Play](https://play.google.com/store/apps/details?id=net.bither)
