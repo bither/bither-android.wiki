@@ -1,4 +1,4 @@
-Welcome to the bither-android wiki!
+# ## Welcome to the bither-android wiki!
 
 Bither is a simple and secure bitcoin wallet.
 
