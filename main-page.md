@@ -1,0 +1,2 @@
+This commit from 2015 update the bitcoin donation address to: 34FmDRpiATU8j73UxaVqLf1gaZqbK6qHQ4 from 1BsTwoMaX3aYx9Nc8GdgHZzzAGmG669bC3
+1a80b72
